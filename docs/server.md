@@ -37,7 +37,8 @@ Filesystem      Size  Used Avail Use% Mounted on
 
 Försök med en annan nyckel nekas:
 ```
-KLISTRA IN SVARET FRÅN TESTET HÄR
+PS> ssh -i "$env:TEMP\fel_nyckel" -o IdentitiesOnly=yes ubuntu@10.97.0.153
+ubuntu@10.97.0.153: Permission denied (publickey).
 ```
 
 ### Frågor
